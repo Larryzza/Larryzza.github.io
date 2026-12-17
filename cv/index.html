@@ -144,7 +144,7 @@ B.B.A. (Hons) in Financial Services, minor in Applied Mathematics, 2015–2019. 
 </section>
 <section id="research-interests" class="level2">
 <h2 class="anchored" data-anchor-id="research-interests">Research interests</h2>
-<p>Prediction-powered and semi-supervised inference with machine learning and large language model predictions; causal inference for time-to-event outcomes; survival prediction and model evaluation.</p>
+<p>Statistical methods for time-to-event outcomes in biomedical studies, focusing on trustworthy inference with AI-predicted data from machine learning and large language models, causal inference, and prediction model evaluation.</p>
 </section>
 <section id="research-experience" class="level2">
 <h2 class="anchored" data-anchor-id="research-experience">Research experience</h2>
@@ -152,10 +152,10 @@ B.B.A. (Hons) in Financial Services, minor in Applied Mathematics, 2015–2019. 
 <h3 class="anchored" data-anchor-id="ph.d.-research-department-of-biostatistics-ucla">Ph.D.&nbsp;research, Department of Biostatistics, UCLA</h3>
 <p><span class="cv-meta">June 2022–present · Advisor: Dr.&nbsp;Gang Li</span></p>
 <ul>
-<li><strong>Prediction-powered Cox regression with large language model predictions.</strong> A semi-supervised Cox regression method that augments a small labeled sample with predictions, including those from large language models, for a larger unlabeled sample. Under independent censoring, its asymptotic variance is no larger than that of the labeled-only estimator, whether or not the Cox model holds. Applied to NHANES mortality and NACC dementia progression. Manuscript in preparation; Python package in development.</li>
-<li><strong>Predictive performance evaluation for survival and competing risks.</strong> Time-restricted generalized R² and pseudo-R² measures for right-censored competing-risk prediction (<em>Biometrics</em>, in press). A tutorial on survival prediction performance measures and the R package PAmeasures (submitted to <em>Statistics in Medicine</em>).</li>
+<li><strong>Robust and safe prediction-assisted Cox regression (RSPA-Cox).</strong> Safe use of machine learning and large language model predictions to improve efficiency in Cox regression. Joint work with Dr.&nbsp;Jiwei Zhao (UW–Madison); preprint on <a href="https://arxiv.org/abs/2612.25481">arXiv</a>; R and Python package <code>rspacox</code>.</li>
+<li><strong>Predictive performance evaluation for survival and competing risks.</strong> Time-restricted generalized R² and pseudo-R² measures for right-censored competing-risk prediction (<em>Biometrics</em>, 2026). A <a href="https://arxiv.org/abs/2612.20897">tutorial</a> on survival prediction performance measures and the R package PAmeasures (under review at <em>Statistics in Medicine</em>).</li>
 <li><strong>Instrumental variable estimation for censored outcomes.</strong> A data-adaptive censored two-stage least squares estimator for semiparametric accelerated failure time models (<em>Statistics in Biosciences</em>, 2026).</li>
-<li><strong>Historical-control matching for clinical trials.</strong> A matching framework that combines propensity scores from structured covariates with large language model embeddings of clinical notes.</li>
+<li><strong>Historical-control matching for clinical trials</strong> using large language model embeddings of clinical notes.</li>
 </ul>
 </section>
 <section id="epidemiological-modeling-and-predictive-analysis-the-hong-kong-polytechnic-university" class="level3">
@@ -171,6 +171,7 @@ B.B.A. (Hons) in Financial Services, minor in Applied Mathematics, 2015–2019. 
 <section id="software" class="level2">
 <h2 class="anchored" data-anchor-id="software">Software</h2>
 <ul>
+<li><strong>rspacox</strong> (author and maintainer). Robust and safe prediction-assisted Cox regression (RSPA-Cox) in R and Python, with code reproducing the simulations and the NHANES analysis. <a href="https://github.com/Larryzza/rspacox" class="chip">GitHub</a></li>
 <li><strong>PAmeasures</strong> (author and maintainer). Prediction performance measures for continuous and survival outcomes, including right-censored data, competing risks, and case-cohort and nested case-control designs. <a href="https://CRAN.R-project.org/package=PAmeasures" class="chip">CRAN</a> <a href="https://github.com/Larryzza/PAmeasures" class="chip">GitHub</a></li>
 <li><strong>cTSLS</strong>. Censored two-stage least squares for semiparametric AFT models, with a web application. <a href="https://github.com/larryzza/cTSLS" class="chip">GitHub</a> <a href="https://huggingface.co/spaces/ZianZ/ctsls-survival-iv" class="chip">Web app</a></li>
 </ul>
@@ -186,6 +187,7 @@ B.B.A. (Hons) in Financial Services, minor in Applied Mathematics, 2015–2019. 
 <section id="professional-service" class="level2">
 <h2 class="anchored" data-anchor-id="professional-service">Professional service</h2>
 <ul>
+<li>Journal referee: <em>Scientific Reports</em>, <em>BMC Infectious Diseases</em>, <em>Infectious Disease Modelling</em>, <em>BMC Public Health</em>, <em>Journal of Applied Statistics</em>, <em>Archives of Public Health</em>, and <em>PLOS ONE</em>.</li>
 <li>Session chair, “Approaches for Measurement Error and Missing Data,” Joint Statistical Meetings, Boston, MA, August 2026.</li>
 </ul>
 </section>
@@ -954,7 +956,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 Zian Zhuang · Last updated November 2026</p>
+<p>© 2026 Zian Zhuang · Last updated December 2026</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

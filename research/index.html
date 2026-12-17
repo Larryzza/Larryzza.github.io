@@ -133,14 +133,13 @@ ul.task-list li input[type="checkbox"] {
 <p>My main focus is prediction-powered and semi-supervised inference: using predictions from machine learning models and large language models to improve efficiency, while keeping inference valid under censoring and model misspecification.</p>
 <section id="prediction-powered" class="level2">
 <h2 class="anchored" data-anchor-id="prediction-powered">Prediction-powered inference for survival outcomes</h2>
-<p>In many studies, the outcome is observed for only part of the sample, while predictions from machine learning models or large language models are available for everyone. With Dr.&nbsp;Gang Li, I am developing a semi-supervised Cox regression method that uses these predictions to gain efficiency without giving up valid inference.</p>
-<p>The method targets a censoring-free, fixed-horizon Cox projection through inverse probability of censoring weighting, and it combines multiple, possibly dependent predictions with matrix weights. Under independent censoring, its asymptotic variance is no larger than that of the labeled-only estimator, whether or not the Cox model holds. Applications include NHANES mortality and dementia progression in data from the National Alzheimer’s Coordinating Center. A manuscript is in preparation, and a Python package is in development.</p>
-<p>Next, I plan to extend this framework to causal estimands and to doubly robust handling of censoring, where the predictions also inform the model for the event time.</p>
+<p>In many studies, the outcome is observed for only part of the sample, while predictions from machine learning models or large language models are available for everyone. With Dr.&nbsp;Gang Li and Dr.&nbsp;Jiwei Zhao (University of Wisconsin–Madison), I developed <a href="https://arxiv.org/abs/2612.25481">robust and safe prediction-assisted Cox regression</a> (RSPA-Cox), a semi-supervised method that uses these predictions to gain efficiency without giving up valid inference.</p>
+<p>The method combines multiple, possibly imperfect predictions and is never less efficient, asymptotically, than using the labeled data alone, whether or not the predictions are accurate or the Cox model holds. It is implemented in the <a href="https://github.com/Larryzza/rspacox">rspacox</a> package for R and Python.</p>
 </section>
 <section id="evaluating-risk-prediction" class="level2">
 <h2 class="anchored" data-anchor-id="evaluating-risk-prediction">Evaluating risk prediction</h2>
-<p>To assess prediction models for right-censored competing-risk data, I proposed <a href="https://arxiv.org/abs/2507.15040">time-restricted generalized R² measures</a> (<em>Biometrics</em>, in press). They give an interpretable measure of explained variation and model adequacy beyond the C-index, Brier score and time-dependent AUC.</p>
-<p>I also wrote a tutorial on survival prediction performance measures (submitted to <em>Statistics in Medicine</em>) and maintain the R package <a href="https://CRAN.R-project.org/package=PAmeasures">PAmeasures</a>. The package implements discrimination, calibration and overall accuracy measures for right-censored data, competing risks, and case-cohort and nested case-control designs. In earlier work, I contributed to an interpretable machine learning model for <a href="https://doi.org/10.2196/29226">predicting antituberculosis drug-induced liver injury</a>.</p>
+<p>To assess prediction models for right-censored competing-risk data, I proposed <a href="https://arxiv.org/abs/2507.15040">time-restricted generalized R² measures</a> (<em>Biometrics</em>, 2026). They give an interpretable measure of explained variation and model adequacy beyond the C-index, Brier score and time-dependent AUC.</p>
+<p>I also wrote a <a href="https://arxiv.org/abs/2612.20897">tutorial on survival prediction performance measures</a> (under review at <em>Statistics in Medicine</em>) and maintain the R package <a href="https://CRAN.R-project.org/package=PAmeasures">PAmeasures</a>. The package implements discrimination, calibration and overall accuracy measures for right-censored data, competing risks, and case-cohort and nested case-control designs. In earlier work, I contributed to an interpretable machine learning model for <a href="https://doi.org/10.2196/29226">predicting antituberculosis drug-induced liver injury</a>.</p>
 </section>
 <section id="causal-inference-with-censored-outcomes" class="level2">
 <h2 class="anchored" data-anchor-id="causal-inference-with-censored-outcomes">Causal inference with censored outcomes</h2>
@@ -900,7 +899,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 Zian Zhuang · Last updated November 2026</p>
+<p>© 2026 Zian Zhuang · Last updated December 2026</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
